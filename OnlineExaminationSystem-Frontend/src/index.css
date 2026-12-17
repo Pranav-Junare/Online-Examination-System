@@ -1,0 +1,17 @@
+/* Apply predictable sizing and readable defaults across the app. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Keep form controls consistent with the surrounding text. */
+button,
+input,
+select {
+  font: inherit;
+}

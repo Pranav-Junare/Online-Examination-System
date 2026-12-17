@@ -1,0 +1,38 @@
+/* Center the app content and limit line length for readability. */
+main {
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Add basic spacing between forms and their grouped fields. */
+form,
+section {
+  margin: 1rem 0;
+}
+
+fieldset {
+  margin: 1rem 0;
+  padding: 1rem;
+}
+
+label {
+  display: block;
+  margin: 0.75rem 0;
+}
+
+input:not([type='radio']),
+select {
+  display: block;
+  max-width: 100%;
+  margin-top: 0.25rem;
+}
+
+/* Keep answer options visually separated. */
+.choice {
+  margin: 0.5rem 0;
+}
+
+button {
+  margin: 0.75rem 0;
+}
